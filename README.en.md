@@ -5,7 +5,7 @@
 **The player like it used to be – only prettier.**
 Small, fast, starts instantly and plays just about anything: music and videos right in the window,
 internet radio (more than 50,000 stations) with recording, YouTube Music, tempo and key detection, a tag editor, an audio cutter,
-MIDI with a track view, 10-band equalizer, 16 visualizers and a mini mode – in a modern dark design. In English and German.
+MIDI with a track view, a picture viewer for all common formats, 10-band equalizer, 16 visualizers and a mini mode – in a modern dark design. In English and German.
 
 **[⬇ Download the latest version for Windows and Linux](https://github.com/hunther2k/vintamp-releases/releases/latest)**
 
@@ -55,6 +55,14 @@ MIDI with a track view, 10-band equalizer, 16 visualizers and a mini mode – in
 **Full screen like at the movies** – just the picture; move the mouse and the control bar fades in smoothly over the video and disappears again:
 
 <p><img src="docs/video-vollbild.png" alt="Vintamp – video in full screen with the control bar shown" width="790"></p>
+
+**View pictures** – open a picture and go through the whole folder with **← →** while the music keeps playing; including HEIC from iPhones and RAW from cameras:
+
+<p>
+  <img src="docs/bilder.png" alt="Vintamp – picture viewer showing a single picture" width="390">
+  &nbsp;
+  <img src="docs/bilder-ordner.png" alt="Vintamp – overview of a picture folder" width="390">
+</p>
 
 **Audio cutter** – right-click an audio file → “Cut …”: works like an audio editor, with a mixer and a graphic EQ:
 
@@ -163,6 +171,19 @@ MIDI with a track view, 10-band equalizer, 16 visualizers and a mini mode – in
   every transition is numbered in the log – with rating, warnings, reasons and rejected tracks
 - While the deck plays, the normal player pauses – and vice versa
 - For local audio files for now (MP3, FLAC, WAV, OGG, M4A …)
+
+**Pictures**
+- Open a picture or drag it into the window – its whole folder comes along: **← →** to browse, Home/End jump to the
+  first or last picture; the music keeps playing
+- Opening a folder shows all its pictures as an overview, sorted by name or date
+- **Formats:** JPEG, PNG, GIF and WebP (animated too), AVIF, HEIC/HEIF from iPhones, JPEG XL, TIFF, BMP, SVG, PSD,
+  JPEG 2000, TGA, DDS, HDR, EXR, ICO and more – plus RAW photos (CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2 …)
+  using the preview the camera stores inside the file
+- Zoom with the mouse wheel or + / −, drag to move, 0 = fit, 1 = original size, R = rotate the view
+- Full screen with F or a double-click – just the picture, the bars disappear on their own; Esc to go back
+- **Slideshow** with D: starts at the current picture in full screen, with soft crossfades, 3 to 60 seconds per picture – to your own music
+- **Del** moves a picture to the recycle bin; if the drive has none (a network drive, for example), Windows asks first
+- Viewing, zooming and rotating never change your files
 
 **Internet radio**
 - More than 50,000 stations worldwide from the free radio-browser.info directory
@@ -301,7 +322,7 @@ curl -fsSL https://raw.githubusercontent.com/hunther2k/vintamp-releases/main/ins
 ```
 
 Vintamp is downloaded, starts and adds itself to your app menu – with icon and
-“Open with Vintamp” for music and videos. From then on you start it from the menu as usual,
+“Open with Vintamp” for music, videos and pictures. From then on you start it from the menu as usual,
 and updates arrive on their own.
 
 **Without a terminal:** download `Vintamp_x.y.z_amd64.AppImage` → right-click → **Properties** →
@@ -337,6 +358,7 @@ Feel free to open an [issue](https://github.com/hunther2k/vintamp-releases/issue
 ## Thanks
 
 - Playback: [mpv](https://mpv.io)
+- HEIC pictures on Linux: [libheif](https://github.com/strukturag/libheif) and [libde265](https://github.com/strukturag/libde265) – LGPL
 - Fonts on Linux: [Selawik](https://github.com/microsoft/Selawik) and
   [Cascadia Mono](https://github.com/microsoft/cascadia-code) by Microsoft – SIL Open Font License
 - Internet radio directory: [radio-browser.info](https://www.radio-browser.info)

@@ -5,7 +5,7 @@
 **Der Player, wie er früher war – nur schöner.**
 Klein, schnell, startet sofort und spielt so gut wie alles: Musik und Videos direkt im Fenster,
 Internetradio (über 50.000 Sender) mit Aufnahme, YouTube Music, Tempo- und Tonart-Erkennung, Tag-Editor, Audio-Cutter,
-MIDI mit Spur-Ansicht, 10-Band-Equalizer, 16 Visualizer und Mini-Modus – im modernen dunklen Design. Auf Deutsch und Englisch.
+MIDI mit Spur-Ansicht, Bildbetrachter für alle gängigen Formate, 10-Band-Equalizer, 16 Visualizer und Mini-Modus – im modernen dunklen Design. Auf Deutsch und Englisch.
 
 **[⬇ Neueste Version für Windows und Linux herunterladen](https://github.com/hunther2k/vintamp-releases/releases/latest)**
 
@@ -53,6 +53,14 @@ MIDI mit Spur-Ansicht, 10-Band-Equalizer, 16 Visualizer und Mini-Modus – im mo
 **Vollbild wie im Kino** – nur das Bild; bewegst du die Maus, blendet die Bedienleiste weich über dem Video ein und verschwindet wieder:
 
 <p><img src="docs/video-vollbild.png" alt="Vintamp – Video im Vollbild mit eingeblendeter Bedienleiste" width="790"></p>
+
+**Bilder ansehen** – ein Bild öffnen und mit **← →** durch den ganzen Ordner blättern, während die Musik weiterläuft; auch HEIC vom iPhone und RAW aus der Kamera:
+
+<p>
+  <img src="docs/bilder.png" alt="Vintamp – Bildbetrachter mit Einzelansicht" width="390">
+  &nbsp;
+  <img src="docs/bilder-ordner.png" alt="Vintamp – Übersicht eines Bilder-Ordners" width="390">
+</p>
 
 **Audio-Cutter** – Rechtsklick auf eine Audiodatei → „Schneiden …“: bedient sich wie ein Audio-Editor, mit Mixer und grafischem EQ:
 
@@ -162,6 +170,19 @@ MIDI mit Spur-Ansicht, 10-Band-Equalizer, 16 Visualizer und Mini-Modus – im mo
   und abgelehnten Titeln
 - Läuft das Pult, pausiert der normale Player – und umgekehrt
 - Vorerst für lokale Audiodateien (MP3, FLAC, WAV, OGG, M4A …)
+
+**Bilder**
+- Bild öffnen oder ins Fenster ziehen – der ganze Ordner kommt mit: **← →** blättern weiter, Pos1/Ende springen zum
+  ersten bzw. letzten Bild; die Musik läuft dabei weiter
+- Ordner öffnen zeigt alle Bilder als Übersicht, sortiert nach Name oder Datum
+- **Formate:** JPEG, PNG, GIF und WebP (auch animiert), AVIF, HEIC/HEIF vom iPhone, JPEG XL, TIFF, BMP, SVG, PSD,
+  JPEG 2000, TGA, DDS, HDR, EXR, ICO und weitere – dazu RAW-Fotos (CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2 …)
+  über die Vorschau, die die Kamera in der Datei mitspeichert
+- Zoomen mit Mausrad oder + / −, verschieben mit der Maus, 0 = einpassen, 1 = Originalgröße, R = Ansicht drehen
+- Vollbild mit F oder Doppelklick – nur das Bild, die Leisten verschwinden von selbst; Esc zurück
+- **Diashow** mit D: ab dem aktuellen Bild im Vollbild, weich überblendet, 3 bis 60 Sekunden je Bild – mit deiner Musik dazu
+- **Entf** schiebt ein Bild in den Papierkorb; hat das Laufwerk keinen (z. B. ein Netzlaufwerk), fragt Windows vorher nach
+- Ansehen, Zoomen und Drehen verändern deine Dateien nie
 
 **Internetradio**
 - Über 50.000 Sender weltweit aus dem freien Verzeichnis radio-browser.info
@@ -300,7 +321,7 @@ curl -fsSL https://raw.githubusercontent.com/hunther2k/vintamp-releases/main/ins
 ```
 
 Vintamp wird geladen, startet und trägt sich selbst ins Startmenü ein – mit Symbol und
-„Öffnen mit Vintamp“ für Musik und Videos. Danach startest du es ganz normal übers Menü,
+„Öffnen mit Vintamp“ für Musik, Videos und Bilder. Danach startest du es ganz normal übers Menü,
 Updates kommen von allein.
 
 **Ohne Terminal:** `Vintamp_x.y.z_amd64.AppImage` herunterladen → Rechtsklick → **Eigenschaften** →
@@ -336,6 +357,7 @@ Schreib es gern als [Issue](https://github.com/hunther2k/vintamp-releases/issues
 ## Danke
 
 - Wiedergabe: [mpv](https://mpv.io)
+- HEIC-Bilder unter Linux: [libheif](https://github.com/strukturag/libheif) und [libde265](https://github.com/strukturag/libde265) – LGPL
 - Schriften unter Linux: [Selawik](https://github.com/microsoft/Selawik) und
   [Cascadia Mono](https://github.com/microsoft/cascadia-code) von Microsoft – SIL Open Font License
 - Internetradio-Verzeichnis: [radio-browser.info](https://www.radio-browser.info)
